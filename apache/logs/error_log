@@ -1,0 +1,7 @@
+[Sat Dec 26 13:29:29.611060 2026] [ssl:warn] [pid 3208:tid 352] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 26 13:29:29.646092 2026] [ssl:warn] [pid 3208:tid 352] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 26 13:29:30.056152 2026] [mpm_winnt:notice] [pid 3208:tid 352] AH00455: Apache/2.4.72 (Win64) OpenSSL/3.5.10 PHP/8.6.1 configured -- resuming normal operations
+[Sat Dec 26 13:29:30.056152 2026] [mpm_winnt:notice] [pid 3208:tid 352] AH00456: Apache Lounge VS18 Server built: Dec  8 2026 09:21:57
+[Sat Dec 26 13:29:30.056152 2026] [core:notice] [pid 3208:tid 352] AH00094: Command line: 'c:\\xampp-baru\\apache\\bin\\httpd.exe -d C:/xampp-baru/apache'
+[Sat Dec 26 13:29:30.059814 2026] [mpm_winnt:notice] [pid 3208:tid 352] AH00418: Parent: Created child process 20056
+[Sat Dec 26 13:29:30.407037 2026] [ssl:warn] [pid 20056:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
